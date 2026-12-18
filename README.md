@@ -1,7 +1,7 @@
 ### Olá mortal 👋
 
-- ☕ Desenvolvedor de Software (JAVA (Spring Boot) | PHP (Laravel) | Javascript (NodeJs ReactJs, NextJs e TypeScript)| C++
-- 👨‍💻 Confira meu [Portfólio clicando aqui](https://rigoberto.starfalltech.cloud/)
+- ☕ Desenvolvedor de Software | JAVA (Spring Boot) | PHP (Laravel) | Javascript (NodeJs ReactJs, NextJs e TypeScript) | C++
+- 👨‍💻 Confira meu [Portfólio Clicando Aqui](https://rigoberto.starfalltech.cloud/)
 - 🎓 Certificado oficialmente pela AWS (AWS Certified Cloud Practitioner)
 - 📫 Entre em contato comigo pelo email rigo.rfp@gmail.com
 ##
